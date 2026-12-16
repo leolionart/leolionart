@@ -25,37 +25,36 @@
 ---
 
 <!--START_SECTION:activities-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-646%20hrs%2022%20mins-blue?style=flat)
+### 📊 This week
 
-📊 **This Week I Spent My Time On** 
+**50** contributions (▼ 21 vs last week) · **7/7** active days · **0** pull requests
 
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
+**Where my time went**
 
 ```text
-No AI Coding Activity Tracked This Week
+ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  18.6%
+npc                             1 commit   ░░░░░░░░░░░░░░░░░░░░   2.3%
+graphite-pulse-theme            1 commit   ░░░░░░░░░░░░░░░░░░░░   2.3%
+Private projects (6)           33 commits  ███████████████░░░░░  76.7%
 ```
+🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [npc](https://github.com/leolionart/npc) · [graphite-pulse-theme](https://github.com/leolionart/graphite-pulse-theme)
 
-**I Mostly Code in TypeScript** 
+**Languages** (by each repo's main language)
 
 ```text
-TypeScript               20 repos            ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   33.33 % 
-Python                   13 repos            ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   21.67 % 
-JavaScript               8 repos             ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   13.33 % 
-HTML                     5 repos             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.33 % 
-Kotlin                   1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.67 % 
+Python                         31 commits  ███████████████░░░░░  73.8%
+JavaScript                     11 commits  █████░░░░░░░░░░░░░░░  26.2%
 ```
 
+### 🚀 Latest releases
 
+- [**ha-gym-tracker** v1.6.0](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.6.0) · 2026-12-16
+- [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
+- [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
+- [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
+- [**imou-camera-studio** v1.1.0](https://github.com/leolionart/imou-camera-studio/releases/tag/v1.1.0) · 2026-10-18
 
-
+<sub>Updated 16 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
