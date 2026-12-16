@@ -27,23 +27,22 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**50** contributions (▼ 21 vs last week) · **7/7** active days · **0** pull requests
+**49** contributions (▼ 22 vs last week) · **7/7** active days · **0** pull requests
 
 **Where my time went**
 
 ```text
-ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  18.6%
-npc                             1 commit   ░░░░░░░░░░░░░░░░░░░░   2.3%
-graphite-pulse-theme            1 commit   ░░░░░░░░░░░░░░░░░░░░   2.3%
-Private projects (6)           33 commits  ███████████████░░░░░  76.7%
+ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  19.5%
+npc                             1 commit   ░░░░░░░░░░░░░░░░░░░░   2.4%
+Private projects (5)           32 commits  ████████████████░░░░  78.0%
 ```
-🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [npc](https://github.com/leolionart/npc) · [graphite-pulse-theme](https://github.com/leolionart/graphite-pulse-theme)
+🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [npc](https://github.com/leolionart/npc)
 
 **Languages** (by each repo's main language)
 
 ```text
-Python                         31 commits  ███████████████░░░░░  73.8%
-JavaScript                     11 commits  █████░░░░░░░░░░░░░░░  26.2%
+Python                         31 commits  ███████████████░░░░░  75.6%
+JavaScript                     10 commits  █████░░░░░░░░░░░░░░░  24.4%
 ```
 
 ### 🚀 Latest releases
