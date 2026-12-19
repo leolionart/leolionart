@@ -27,22 +27,22 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**51** contributions (▼ 10 vs last week) · **6/7** active days · **2** pull requests
+**49** contributions (▼ 12 vs last week) · **6/7** active days · **2** pull requests
 
 **Where my time went**
 
 ```text
-ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  19.0%
+ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  19.5%
 npc                             1 commit   ░░░░░░░░░░░░░░░░░░░░   2.4%
-Private projects (5)           33 commits  ████████████████░░░░  78.6%
+Private projects (5)           32 commits  ████████████████░░░░  78.0%
 ```
 🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [npc](https://github.com/leolionart/npc)
 
 **Languages** (by each repo's main language)
 
 ```text
-Python                         32 commits  ███████████████░░░░░  76.2%
-JavaScript                     10 commits  █████░░░░░░░░░░░░░░░  23.8%
+Python                         31 commits  ███████████████░░░░░  75.6%
+JavaScript                     10 commits  █████░░░░░░░░░░░░░░░  24.4%
 ```
 
 ### 🚀 Latest releases
@@ -53,7 +53,7 @@ JavaScript                     10 commits  █████░░░░░░░�
 - [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 - [**imou-camera-studio** v1.1.0](https://github.com/leolionart/imou-camera-studio/releases/tag/v1.1.0) · 2026-10-18
 
-<sub>Updated 18 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 19 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
