@@ -27,33 +27,33 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**49** contributions (▼ 12 vs last week) · **6/7** active days · **2** pull requests
+**55** contributions (▼ 1 vs last week) · **7/7** active days · **2** pull requests
 
 **Where my time went**
 
 ```text
-ha-gym-tracker                  8 commits  ████░░░░░░░░░░░░░░░░  19.5%
-npc                             1 commit   ░░░░░░░░░░░░░░░░░░░░   2.4%
-Private projects (5)           32 commits  ████████████████░░░░  78.0%
+ha-gym-tracker                 10 commits  ██████░░░░░░░░░░░░░░  28.6%
+npc                             1 commit   █░░░░░░░░░░░░░░░░░░░   2.9%
+Private projects (5)           24 commits  ██████████████░░░░░░  68.6%
 ```
 🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [npc](https://github.com/leolionart/npc)
 
 **Languages** (by each repo's main language)
 
 ```text
-Python                         31 commits  ███████████████░░░░░  75.6%
-JavaScript                     10 commits  █████░░░░░░░░░░░░░░░  24.4%
+Python                         21 commits  ████████████░░░░░░░░  60.0%
+JavaScript                     14 commits  ████████░░░░░░░░░░░░  40.0%
 ```
 
 ### 🚀 Latest releases
 
-- [**ha-gym-tracker** v1.6.0](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.6.0) · 2026-12-16
+- [**ha-gym-tracker** v1.9.0](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.0) · 2026-12-20
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
 - [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
 - [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 - [**imou-camera-studio** v1.1.0](https://github.com/leolionart/imou-camera-studio/releases/tag/v1.1.0) · 2026-10-18
 
-<sub>Updated 19 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 20 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
