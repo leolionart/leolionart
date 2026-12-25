@@ -27,32 +27,35 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**27** contributions (▼ 26 vs last week) · **6/7** active days · **2** pull requests
+**29** contributions (▼ 23 vs last week) · **7/7** active days · **0** pull requests
 
 **Where my time went**
 
 ```text
-ha-gym-tracker                  4 commits  ███░░░░░░░░░░░░░░░░░  16.7%
-Private projects (4)           20 commits  █████████████████░░░  83.3%
+ha-gym-tracker                  5 commits  ███░░░░░░░░░░░░░░░░░  17.2%
+ruijie-cli                      2 commits  █░░░░░░░░░░░░░░░░░░░   6.9%
+design-skills                   1 commit   █░░░░░░░░░░░░░░░░░░░   3.4%
+Private projects (4)           21 commits  ██████████████░░░░░░  72.4%
 ```
-🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker)
+🔗 [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [ruijie-cli](https://github.com/leolionart/ruijie-cli) · [design-skills](https://github.com/leolionart/design-skills)
 
 **Languages** (by each repo's main language)
 
 ```text
-Python                         16 commits  █████████████░░░░░░░  66.7%
-JavaScript                      8 commits  ███████░░░░░░░░░░░░░  33.3%
+Python                         19 commits  █████████████░░░░░░░  65.5%
+JavaScript                      9 commits  ██████░░░░░░░░░░░░░░  31.0%
+TypeScript                      1 commit   █░░░░░░░░░░░░░░░░░░░   3.4%
 ```
 
 ### 🚀 Latest releases
 
-- [**ha-gym-tracker** v1.9.2](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.2) · 2026-12-23
+- [**ha-gym-tracker** v1.9.3](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.3) · 2026-12-25
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
 - [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
 - [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 - [**imou-camera-studio** v1.1.0](https://github.com/leolionart/imou-camera-studio/releases/tag/v1.1.0) · 2026-10-18
 
-<sub>Updated 24 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 25 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
