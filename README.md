@@ -27,37 +27,37 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**42** contributions (▼ 9 vs last week) · **7/7** active days · **1** pull requests
+**46** contributions (▼ 10 vs last week) · **7/7** active days · **1** pull requests
 
 **Where my time went**
 
 ```text
-enpass-cli                      7 commits  ████░░░░░░░░░░░░░░░░  17.5%
-ha-gym-tracker                  6 commits  ███░░░░░░░░░░░░░░░░░  15.0%
-ruijie-cli                      2 commits  █░░░░░░░░░░░░░░░░░░░   5.0%
-design-skills                   1 commit   ░░░░░░░░░░░░░░░░░░░░   2.5%
-Private projects (5)           24 commits  ████████████░░░░░░░░  60.0%
+enpass-cli                      7 commits  ████░░░░░░░░░░░░░░░░  17.9%
+ha-gym-tracker                  6 commits  ███░░░░░░░░░░░░░░░░░  15.4%
+ruijie-cli                      2 commits  █░░░░░░░░░░░░░░░░░░░   5.1%
+design-skills                   1 commit   █░░░░░░░░░░░░░░░░░░░   2.6%
+Private projects (5)           23 commits  ████████████░░░░░░░░  59.0%
 ```
 🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [ruijie-cli](https://github.com/leolionart/ruijie-cli) · [design-skills](https://github.com/leolionart/design-skills)
 
 **Languages** (by each repo's main language)
 
 ```text
-Python                         21 commits  ██████████░░░░░░░░░░  52.5%
-JavaScript                     10 commits  █████░░░░░░░░░░░░░░░  25.0%
-Swift                           7 commits  ████░░░░░░░░░░░░░░░░  17.5%
-TypeScript                      2 commits  █░░░░░░░░░░░░░░░░░░░   5.0%
+Python                         21 commits  ███████████░░░░░░░░░  53.8%
+JavaScript                      9 commits  █████░░░░░░░░░░░░░░░  23.1%
+Swift                           7 commits  ████░░░░░░░░░░░░░░░░  17.9%
+TypeScript                      2 commits  █░░░░░░░░░░░░░░░░░░░   5.1%
 ```
 
 ### 🚀 Latest releases
 
+- [**ha-gym-tracker** v1.9.6](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.6) · 2026-12-27
 - [**enpass-cli** v0.3.0](https://github.com/leolionart/enpass-cli/releases/tag/v0.3.0) · 2026-12-26
-- [**ha-gym-tracker** v1.9.4](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.4) · 2026-12-25
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
 - [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
 - [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 
-<sub>Updated 26 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 27 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
