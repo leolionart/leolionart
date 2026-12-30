@@ -27,7 +27,7 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**63** contributions (▲ 21 vs last week) · **7/7** active days · **1** pull requests
+**66** contributions (▲ 22 vs last week) · **7/7** active days · **1** pull requests
 
 **Where my time went**
 
@@ -36,9 +36,10 @@ enpass-cli                     27 commits  █████████░░░�
 ha-gym-tracker                  5 commits  ██░░░░░░░░░░░░░░░░░░   8.1%
 ruijie-cli                      2 commits  █░░░░░░░░░░░░░░░░░░░   3.2%
 design-skills                   1 commit   ░░░░░░░░░░░░░░░░░░░░   1.6%
-Private projects (7)           27 commits  █████████░░░░░░░░░░░  43.5%
+ha-livwell-watch                1 commit   ░░░░░░░░░░░░░░░░░░░░   1.6%
+Private projects (7)           26 commits  ████████░░░░░░░░░░░░  41.9%
 ```
-🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [ruijie-cli](https://github.com/leolionart/ruijie-cli) · [design-skills](https://github.com/leolionart/design-skills)
+🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [ruijie-cli](https://github.com/leolionart/ruijie-cli) · [ha-livwell-watch](https://github.com/leolionart/ha-livwell-watch) · [design-skills](https://github.com/leolionart/design-skills)
 
 **Languages** (by each repo's main language)
 
@@ -52,13 +53,13 @@ Shell                           1 commit   ░░░░░░░░░░░░�
 
 ### 🚀 Latest releases
 
+- [**ha-gym-tracker** v1.9.7](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.7) · 2026-12-30
 - [**enpass-cli** v0.6.2](https://github.com/leolionart/enpass-cli/releases/tag/v0.6.2) · 2026-12-28
-- [**ha-gym-tracker** v1.9.6](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.6) · 2026-12-27
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
 - [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
 - [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 
-<sub>Updated 29 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 30 Dec 2026 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
