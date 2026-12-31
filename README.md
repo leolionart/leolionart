@@ -32,23 +32,23 @@
 **Where my time went**
 
 ```text
-enpass-cli                     29 commits  ███████░░░░░░░░░░░░░  35.4%
-ha-music                        9 commits  ██░░░░░░░░░░░░░░░░░░  11.0%
-ha-gym-tracker                  5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
-halo-beat                       5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
-clisbot                         3 commits  █░░░░░░░░░░░░░░░░░░░   3.7%
-Private projects (6)           26 commits  ██████░░░░░░░░░░░░░░  31.7%
-Other public repos              5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
+enpass-cli                     29 commits  ███████░░░░░░░░░░░░░  34.5%
+ha-music                        9 commits  ██░░░░░░░░░░░░░░░░░░  10.7%
+halo-beat                       7 commits  ██░░░░░░░░░░░░░░░░░░   8.3%
+ha-gym-tracker                  5 commits  █░░░░░░░░░░░░░░░░░░░   6.0%
+clisbot                         3 commits  █░░░░░░░░░░░░░░░░░░░   3.6%
+Private projects (6)           26 commits  ██████░░░░░░░░░░░░░░  31.0%
+Other public repos              5 commits  █░░░░░░░░░░░░░░░░░░░   6.0%
 ```
 🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-music](https://github.com/leolionart/ha-music) · [halo-beat](https://github.com/leolionart/halo-beat) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [clisbot](https://github.com/longbkit/clisbot)
 
 **Languages** (by each repo's main language)
 
 ```text
-Swift                          43 commits  ██████████░░░░░░░░░░  52.4%
-Python                         21 commits  █████░░░░░░░░░░░░░░░  25.6%
-TypeScript                      9 commits  ██░░░░░░░░░░░░░░░░░░  11.0%
-JavaScript                      8 commits  ██░░░░░░░░░░░░░░░░░░   9.8%
+Swift                          45 commits  ███████████░░░░░░░░░  53.6%
+Python                         21 commits  █████░░░░░░░░░░░░░░░  25.0%
+TypeScript                      9 commits  ██░░░░░░░░░░░░░░░░░░  10.7%
+JavaScript                      8 commits  ██░░░░░░░░░░░░░░░░░░   9.5%
 Shell                           1 commit   ░░░░░░░░░░░░░░░░░░░░   1.2%
 ```
 
