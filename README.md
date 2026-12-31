@@ -27,39 +27,40 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**66** contributions (▲ 37 vs last week) · **6/7** active days · **2** pull requests
+**87** contributions (▲ 58 vs last week) · **7/7** active days · **2** pull requests
 
 **Where my time went**
 
 ```text
-enpass-cli                     27 commits  █████████░░░░░░░░░░░  43.5%
-ha-gym-tracker                  5 commits  ██░░░░░░░░░░░░░░░░░░   8.1%
-ruijie-cli                      2 commits  █░░░░░░░░░░░░░░░░░░░   3.2%
-design-skills                   1 commit   ░░░░░░░░░░░░░░░░░░░░   1.6%
-ha-livwell-watch                1 commit   ░░░░░░░░░░░░░░░░░░░░   1.6%
-Private projects (7)           26 commits  ████████░░░░░░░░░░░░  41.9%
+enpass-cli                     29 commits  ███████░░░░░░░░░░░░░  35.4%
+ha-music                        9 commits  ██░░░░░░░░░░░░░░░░░░  11.0%
+ha-gym-tracker                  5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
+halo-beat                       5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
+clisbot                         3 commits  █░░░░░░░░░░░░░░░░░░░   3.7%
+Private projects (6)           26 commits  ██████░░░░░░░░░░░░░░  31.7%
+Other public repos              5 commits  █░░░░░░░░░░░░░░░░░░░   6.1%
 ```
-🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [ruijie-cli](https://github.com/leolionart/ruijie-cli) · [ha-livwell-watch](https://github.com/leolionart/ha-livwell-watch) · [design-skills](https://github.com/leolionart/design-skills)
+🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-music](https://github.com/leolionart/ha-music) · [halo-beat](https://github.com/leolionart/halo-beat) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [clisbot](https://github.com/longbkit/clisbot)
 
 **Languages** (by each repo's main language)
 
 ```text
-Swift                          27 commits  █████████░░░░░░░░░░░  43.5%
-Python                         21 commits  ███████░░░░░░░░░░░░░  33.9%
-JavaScript                      8 commits  ███░░░░░░░░░░░░░░░░░  12.9%
-TypeScript                      5 commits  ██░░░░░░░░░░░░░░░░░░   8.1%
-Shell                           1 commit   ░░░░░░░░░░░░░░░░░░░░   1.6%
+Swift                          43 commits  ██████████░░░░░░░░░░  52.4%
+Python                         21 commits  █████░░░░░░░░░░░░░░░  25.6%
+TypeScript                      9 commits  ██░░░░░░░░░░░░░░░░░░  11.0%
+JavaScript                      8 commits  ██░░░░░░░░░░░░░░░░░░   9.8%
+Shell                           1 commit   ░░░░░░░░░░░░░░░░░░░░   1.2%
 ```
 
 ### 🚀 Latest releases
 
+- [**ha-music** v0.6.0](https://github.com/leolionart/ha-music/releases/tag/v0.6.0) · 2026-12-31
 - [**ha-gym-tracker** v1.9.7](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.7) · 2026-12-30
 - [**enpass-cli** v0.6.2](https://github.com/leolionart/enpass-cli/releases/tag/v0.6.2) · 2026-12-28
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
 - [**graphite-pulse-theme** v1.0.0](https://github.com/leolionart/graphite-pulse-theme/releases/tag/v1.0.0) · 2026-12-09
-- [**naai-erp** release-20261128-sha-28ee4ca15b24](https://github.com/leolionart/naai-erp/releases/tag/release-20261128-sha-28ee4ca15b24) · 2026-11-28
 
-<sub>Updated 31 Dec 2026 from GitHub activity.</sub>
+<sub>Updated 01 Jan 2027 from GitHub activity.</sub>
 <!--END_SECTION:activities-->
 
 <h3 align="left">Connect with me:</h3>
