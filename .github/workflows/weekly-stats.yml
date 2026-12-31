@@ -23,3 +23,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Update weekly stats"
           git push
+      # The overview, language and snake images are built by the github-stats repository
+      - name: Refresh stats images
+        run: gh workflow run main.yml -R leolionart/github-stats
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}

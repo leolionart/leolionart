@@ -18,15 +18,47 @@ def rest(path):
         return json.load(r)
 
 def commits_by_repo(since):
-    """Commit search, unlike contributionsCollection, also breaks down private repositories."""
-    repos = {}
-    for page in range(1, 11):  # search API stops at 1000 results
-        items = rest(f"/search/commits?q=author:{USER}+author-date:>={since:%Y-%m-%dT%H:%M:%SZ}&per_page=100&page={page}")["items"]
-        for item in items:
-            repo = item["repository"]
+    """Count commits per repository, listing each recently pushed repo directly.
+
+    The commit search index lags and skips forks, so it is only used to add repos the token does not list
+    (e.g. upstream projects). Commits are deduplicated by SHA, so a fork does not count its upstream's twice.
+    """
+    stamp = f"{since:%Y-%m-%dT%H:%M:%SZ}"
+    repos, seen = {}, set()
+
+    def add(repo, sha):
+        if sha not in seen:
+            seen.add(sha)
             repos.setdefault(repo["full_name"], [repo, 0])[1] += 1
+
+    for page in range(1, 11):  # search API stops at 1000 results
+        items = rest(f"/search/commits?q=author:{USER}+author-date:>={stamp}&per_page=100&page={page}")["items"]
+        for item in items:
+            add(item["repository"], item["sha"])
         if len(items) < 100:
             break
+
+    page, recent = 1, []
+    while True:
+        batch = rest(f"/user/repos?sort=pushed&per_page=100&page={page}")
+        recent += [r for r in batch if (r["pushed_at"] or "") >= stamp]
+        if len(batch) < 100 or (batch[-1]["pushed_at"] or "") < stamp:
+            break
+        page += 1
+    for repo in recent:
+        page = 1
+        while True:
+            try:
+                commits = rest(f"/repos/{repo['full_name']}/commits?author={USER}&since={stamp}&per_page=100&page={page}")
+            except OSError as e:  # never print the repo name, it may be private
+                print(f"Skipped one repository: {getattr(e, 'code', type(e).__name__)}")
+                break
+            for c in commits:
+                if c["commit"]["author"]["date"] >= stamp:
+                    add(repo, c["sha"])
+            if len(commits) < 100:
+                break
+            page += 1
     return repos
 
 def gql(query, **variables):
