@@ -27,34 +27,34 @@
 <!--START_SECTION:activities-->
 ### 📊 This week
 
-**87** contributions (▲ 58 vs last week) · **7/7** active days · **2** pull requests
+**107** contributions (▲ 72 vs last week) · **7/7** active days · **4** pull requests
 
 **Where my time went**
 
 ```text
-enpass-cli                     29 commits  ███████░░░░░░░░░░░░░  34.5%
-ha-music                        9 commits  ██░░░░░░░░░░░░░░░░░░  10.7%
-halo-beat                       7 commits  ██░░░░░░░░░░░░░░░░░░   8.3%
-ha-gym-tracker                  5 commits  █░░░░░░░░░░░░░░░░░░░   6.0%
-clisbot                         3 commits  █░░░░░░░░░░░░░░░░░░░   3.6%
-Private projects (6)           26 commits  ██████░░░░░░░░░░░░░░  31.0%
-Other public repos              5 commits  █░░░░░░░░░░░░░░░░░░░   6.0%
+enpass-cli                     32 commits  ███████░░░░░░░░░░░░░  35.6%
+ha-music                       16 commits  ████░░░░░░░░░░░░░░░░  17.8%
+halo-beat                       7 commits  ██░░░░░░░░░░░░░░░░░░   7.8%
+ha-gym-tracker                  4 commits  █░░░░░░░░░░░░░░░░░░░   4.4%
+clisbot                         3 commits  █░░░░░░░░░░░░░░░░░░░   3.3%
+Private projects (6)           26 commits  ██████░░░░░░░░░░░░░░  28.9%
+Other public repos              2 commits  ░░░░░░░░░░░░░░░░░░░░   2.2%
 ```
 🔗 [enpass-cli](https://github.com/leolionart/enpass-cli) · [ha-music](https://github.com/leolionart/ha-music) · [halo-beat](https://github.com/leolionart/halo-beat) · [ha-gym-tracker](https://github.com/leolionart/ha-gym-tracker) · [clisbot](https://github.com/longbkit/clisbot)
 
 **Languages** (by each repo's main language)
 
 ```text
-Swift                          45 commits  ███████████░░░░░░░░░  53.6%
-Python                         21 commits  █████░░░░░░░░░░░░░░░  25.0%
-TypeScript                      9 commits  ██░░░░░░░░░░░░░░░░░░  10.7%
-JavaScript                      8 commits  ██░░░░░░░░░░░░░░░░░░   9.5%
-Shell                           1 commit   ░░░░░░░░░░░░░░░░░░░░   1.2%
+Swift                          55 commits  ████████████░░░░░░░░  61.1%
+Python                         19 commits  ████░░░░░░░░░░░░░░░░  21.1%
+TypeScript                      8 commits  ██░░░░░░░░░░░░░░░░░░   8.9%
+JavaScript                      7 commits  ██░░░░░░░░░░░░░░░░░░   7.8%
+Shell                           1 commit   ░░░░░░░░░░░░░░░░░░░░   1.1%
 ```
 
 ### 🚀 Latest releases
 
-- [**ha-music** v0.6.0](https://github.com/leolionart/ha-music/releases/tag/v0.6.0) · 2026-12-31
+- [**ha-music** v0.10.1](https://github.com/leolionart/ha-music/releases/tag/v0.10.1) · 2027-01-01
 - [**ha-gym-tracker** v1.9.7](https://github.com/leolionart/ha-gym-tracker/releases/tag/v1.9.7) · 2026-12-30
 - [**enpass-cli** v0.6.2](https://github.com/leolionart/enpass-cli/releases/tag/v0.6.2) · 2026-12-28
 - [**npc** v2026.12.16](https://github.com/leolionart/npc/releases/tag/v2026.12.16) · 2026-12-16
